@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href=""><b>VocabApp</b></a>
+        </nav>
+        <div class="logo">
+            <button class="mot">Login</button>
+            <button class="hai">Register</button>
+        </div>
+    </header>
+    <div class="body">
+        <form id="registerForm">
+            <h2 class="h2">Login</h2>
+            <label>Email <span class="danhDau">*</span></label><br>
+            <input type="text" id="email" placeholder="enter your email...">
+            <br>
+            <span class="error" id="errEmail"></span><br>
+
+            <label>Password <span class="danhDau">*</span></label><br>
+           <input type="password" id="password" placeholder="enter your password...">
+           <br>
+           <span class="error" id="errPass"></span><br>
+           <button type="submit" class="button">Login</button>
+        </form>
+    </div>
+    <script src="./login.js"></script>
+</body>
+</html>

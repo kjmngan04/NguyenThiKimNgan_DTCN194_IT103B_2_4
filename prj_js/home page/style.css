@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: #f5f5f5;
+}
+.navbar {
+    height: 70px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.nav-left {
+    display: flex;
+    align-items: center;
+}
+.logo {
+    margin-right: 30px;
+    color: #333;
+}
+.menu span {
+    margin-right: 20px;
+    color: #4b4b4b;
+    cursor: pointer;
+    font-size: 14px;
+}
+.logout-btn {
+    background-color: #e55d4b; 
+    color: white;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+main {
+    width: 100%;
+    height: 80%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+h1 {
+    font-size: 36px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #222;
+}
+.subtitle {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+.started-btn { 
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    margin: 0 10px;
+    background-color: #3B82F6; 
+}
+.account-btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    margin: 0 10px; 
+    background-color: #22C55E; 
+}
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#FFFFFF;
+    font-size: 14px;
+    color: #444343;
+}
